@@ -1,0 +1,421 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9f7;
+    color: #292929;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* HERO SECTION */
+.hero {
+    height: 620px;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("/LensCraft-Studio-Assignment/img/gentle-newlyweds-posing-park.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-subtitle {
+    color: #d5a16c;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #d5a16c;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eee;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #bd8956;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: white;
+    color: #292929;
+}
+
+.secondary-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #292929;
+}
+
+
+/* WELCOME SECTION */
+.welcome-section {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.section-subtitle {
+    color: #bd8956;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.welcome-content h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.welcome-content h2 span {
+    color: #bd8956;
+}
+
+.welcome-content p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #bd8956;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.text-link:hover {
+    color: #292929;
+}
+
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+    padding: 0 20px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+/* SERVICES SECTION */
+.services-section {
+    background: #f1ede8;
+    padding: 85px 30px;
+}
+
+.services-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    background: white;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-info {
+    padding: 25px;
+}
+
+.service-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.service-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* FEATURED GALLERY */
+.featured-section {
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.featured-gallery {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.featured-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.featured-gallery img:hover {
+    transform: scale(1.03);
+}
+
+.gallery-btn {
+    background: #bd8956;
+    color: white;
+}
+
+.gallery-btn:hover {
+    background: #292929;
+}
+
+
+/* CALL TO ACTION */
+.cta-section {
+    background:
+        linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)),
+        url("/LensCraft-Studio-Assignment/img/gentle-newlyweds-posing-park.jpg");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+
+.cta-section span {
+    color: #d5a16c;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.cta-section h2 {
+    font-size: 38px;
+    margin: 20px auto;
+    max-width: 750px;
+}
+
+.cta-section p {
+    color: #ddd;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.cta-btn {
+    background: #bd8956;
+    color: white;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: #292929;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .welcome-section {
+        gap: 30px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        height: 520px;
+        padding: 0 25px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .welcome-section {
+        grid-template-columns: 1fr;
+        margin: 60px auto;
+        gap: 30px;
+    }
+
+    .welcome-image img {
+        height: 300px;
+    }
+
+    .welcome-content h2 {
+        font-size: 30px;
+    }
+
+    .services-section,
+    .featured-section {
+        padding: 65px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-gallery img {
+        height: 200px;
+    }
+
+    .cta-section h2 {
+        font-size: 29px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .featured-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-gallery img {
+        height: 250px;
+    }
+
+}

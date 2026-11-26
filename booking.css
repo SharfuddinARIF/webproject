@@ -1,0 +1,214 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #252525;
+    background: #f8f7f4;
+    line-height: 1.6;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("img/gentle-newlyweds-posing-park.jpg") center/cover;
+}
+
+.hero span, .subtitle {
+    color: #b28a61;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #eee;
+}
+
+/* Booking Section */
+.booking-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* Booking Information */
+.booking-info {
+    padding-top: 25px;
+}
+
+.booking-info h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.booking-info > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.icon {
+    min-width: 45px;
+    height: 45px;
+    border: 1px solid #b28a61;
+    color: #b28a61;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.info-item h3 {
+    font-size: 17px;
+}
+
+.info-item p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Booking Form */
+.booking-form {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.booking-form h2 {
+    font-size: 27px;
+}
+
+.form-description {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #b28a61;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background: #b28a61;
+}
+
+.form-note {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .booking-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 40px auto;
+    }
+
+    .booking-info {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .booking-section {
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .booking-info h2 {
+        font-size: 27px;
+    }
+
+    .booking-form {
+        padding: 22px 16px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

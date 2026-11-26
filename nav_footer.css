@@ -1,0 +1,57 @@
+/*-----------navbar-------------------------*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #fff;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #222;
+}
+
+.logo span {
+  color: #b28a61;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #555;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #b28a61;
+}
+
+
+/*-------------footer--------------------*/
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: #222;
+  color: #ccc;
+}
+
+footer .logo {
+  color: #fff;
+}
+
+footer p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+footer .copyright {
+  color: #999;
+  margin-top: 18px;
+}
